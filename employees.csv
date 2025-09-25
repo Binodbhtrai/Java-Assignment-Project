@@ -1,0 +1,11 @@
+id,name,role,department,baseSalary,rating,bonusTotal,fineTotal,notes
+1,Ahsan Saadat,Manager,IT,5000,GOOD,0,0,
+2,Utsav Parajuli,Regular,Finance,3500,EXCELLENT,200,0,Top performer
+3,Madhusudan Acharya,Regular,IT,3300,AVERAGE,0,50,Late last month
+4,Binod Bhattarai,Regular,HR,3000,GOOD,0,0,
+5,Susan Adhikari,Regular,Marketing,2800,GOOD,0,0,
+6,Man Bahadur,Manager,Finance,5500,EXCELLENT,500,0,Promoted
+7,Jack Page,Regular,Sales,2800,POOR,0,100,Warning issued
+8,David Lee,Regular,Operations,3000,GOOD,0,0,
+9,Chris Wong,Regular,IT,3300,AVERAGE,0,0,
+10,Mohamed Atef Ali Rajab MADNI,Manager,HR,6000,EXCELLENT,0,0,
